@@ -58,6 +58,10 @@ const { totalFavoritos } = storeToRefs(favoritosStores)
 
 
         <div class="botones">
+            <Button variant="domus" class= "mr-2">
+                <RouterLink to="/canvas">Canvas</RouterLink>
+            </Button>
+
             <Dialog
                 :open="dialogApertaEst"
                 @update:open="dialogApertaEst = $event"
